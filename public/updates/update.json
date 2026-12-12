@@ -1,13 +1,14 @@
 {
   "packageName": "com.studio.player",
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "minimumSdk": 28,
-  "apkUrl": "https://github.com/kamaleshsureshkumar506-ship-it/AURA-WEBSITE/releases/download/v1.2/AURA-v1.2.apk",
-  "sha256": "b09bf5fea5b1338f1ab69b1c8c34cf141ab6f69c9658b7e2e1a9f3d3bebba838",
-  "fileSize": 5940300,
-  "releaseDate": "2026-12-12",
+  "apkUrl": "https://github.com/kamaleshsureshkumar506-ship-it/AURA-WEBSITE/releases/download/v1.3/VYBRIX-v1.3.apk",
+  "sha256": "09f8daa42ebe2a7939081cf8745529b4e92188d3bb44aa45bde68432840a85a4",
+  "fileSize": 5961587,
+  "releaseDate": "2026-12-13",
   "changelog": [
-    "Initial public release of AURA."
+    "Rebranded from AURA to VYBRIX (Your Sound. Your Space.) with new AMOLED & Crimson adaptive icon.",
+    "Preserved package ID com.studio.player and user data for seamless in-place upgrades from v1.2."
   ]
 }
