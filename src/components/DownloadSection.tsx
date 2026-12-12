@@ -29,7 +29,7 @@ export function DownloadSection({ manifestState }: DownloadSectionProps) {
               Direct Distribution
             </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-aura-text">
-              Download AURA
+              Download VYBRIX
             </h2>
             <p className="mt-2 text-sm text-aura-muted">
               Reads live release metadata from <code className="font-mono text-aura-text">/updates/update.json</code>.
@@ -100,7 +100,7 @@ export function DownloadSection({ manifestState }: DownloadSectionProps) {
                       className="inline-flex items-center gap-2.5 rounded-xl bg-crimson px-6 py-3.5 text-sm font-bold text-aura-text transition-colors hover:bg-crimson-dim focus:outline-none focus-visible:ring-2 focus-visible:ring-crimson"
                     >
                       <Download className="h-4 w-4" aria-hidden="true" />
-                      Download AURA v{manifest.versionName}
+                      Download VYBRIX v{manifest.versionName}
                     </a>
                   ) : (
                     <button
@@ -134,7 +134,7 @@ export function DownloadSection({ manifestState }: DownloadSectionProps) {
             <ol className="mt-5 space-y-3.5 text-sm text-aura-muted">
               <li className="flex gap-3">
                 <span className="font-mono font-bold text-crimson">01.</span>
-                <span>Download the signed AURA `.apk` file on your Android 9+ device.</span>
+                <span>Download the signed VYBRIX `.apk` file on your Android 9+ device.</span>
               </li>
               <li className="flex gap-3">
                 <span className="font-mono font-bold text-crimson">02.</span>

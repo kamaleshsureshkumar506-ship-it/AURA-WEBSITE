@@ -15,11 +15,11 @@ export function Hero() {
           </div>
 
           <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-aura-text sm:text-5xl lg:text-6xl">
-            Music without boundaries.
+            Your Sound. Your Space.
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-aura-muted sm:text-lg">
-            AURA is built for listeners who own their music. Experience bit-accurate local playback,
+            VYBRIX is built for listeners who own their music. Experience bit-accurate local playback,
             32-bit float DSP, 10-band equalization, spatial soundscapes, and 100% offline intelligence
             with zero accounts, ads, or cloud tracking.
           </p>
@@ -30,7 +30,7 @@ export function Hero() {
               className="inline-flex items-center gap-2.5 rounded-xl bg-crimson px-6 py-3.5 text-sm font-bold text-aura-text transition-colors hover:bg-crimson-dim focus:outline-none focus-visible:ring-2 focus-visible:ring-crimson"
             >
               <ArrowDownToLine className="h-4 w-4" aria-hidden="true" />
-              Download AURA
+              Download VYBRIX
             </a>
             <a
               href="#features"
@@ -59,13 +59,13 @@ export function Hero() {
         {/* Right Android Phone Mockup */}
         <div className="flex justify-center lg:col-span-5">
           <div
-            aria-label="AURA Android player interface preview"
+            aria-label="VYBRIX Android player interface preview"
             className="w-full max-w-[300px] rounded-[2.4rem] border border-aura-border bg-surface p-3 shadow-2xl"
           >
             <div className="rounded-[1.9rem] border border-aura-border/80 bg-amoled p-4">
               {/* Status / Notch */}
               <div className="mb-4 flex items-center justify-between text-[11px] font-mono text-aura-muted">
-                <span>AURA HI-FI</span>
+                <span>VYBRIX HI-FI</span>
                 <span className="rounded bg-crimson/15 px-2 py-0.5 text-[10px] font-semibold text-crimson">
                   FLAC • 32-BIT
                 </span>

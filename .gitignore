@@ -13,3 +13,6 @@ tsconfig.tsbuildinfo
 *.pem
 *.p12
 keystore.properties
+
+.vercel
+.env*

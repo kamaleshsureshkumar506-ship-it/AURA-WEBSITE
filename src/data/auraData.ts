@@ -1,7 +1,7 @@
 import type { FeatureItem, ScreenshotItem } from '../types/release';
 
 /**
- * Features strictly matching AURA's actual Android implementation.
+ * Features strictly matching VYBRIX's actual Android implementation.
  */
 export const AURA_FEATURES: FeatureItem[] = [
   {
@@ -68,41 +68,41 @@ export const SCREENSHOT_ITEMS: ScreenshotItem[] = [
     title: 'Home & Quick Mixes',
     description: 'Personalized offline home screen with Continue Listening, Similar Songs, and Most Played.',
     src: '/screenshots/home.png',
-    alt: 'AURA Android Home screen showing Shuffle All, Continue Listening, and Similar Songs',
+    alt: 'VYBRIX Android Home screen showing Shuffle All, Continue Listening, and Similar Songs',
   },
   {
     id: 'now-playing',
     title: 'Now Playing',
     description: 'Full-screen player with embedded album art, format badge, speed controls, and seek bar.',
     src: '/screenshots/now-playing.png',
-    alt: 'AURA Now Playing screen displaying track artwork, MP3 320 kbps badge, and playback controls',
+    alt: 'VYBRIX Now Playing screen displaying track artwork, MP3 320 kbps badge, and playback controls',
   },
   {
     id: 'audio-studio',
     title: 'Audio Studio & Assistant',
     description: 'Intelligent Studio Assistant, Source Quality analyzer, Output Device routing, and Spatial/EQ controls.',
     src: '/screenshots/audio-studio.png',
-    alt: 'AURA Audio Studio screen with Intelligent Studio Assistant and Source Quality details',
+    alt: 'VYBRIX Audio Studio screen with Intelligent Studio Assistant and Source Quality details',
   },
   {
     id: 'library',
     title: 'Music Library',
     description: 'Browse local audio by Songs, Albums, Artists, Genres, and Folders with instant search.',
     src: '/screenshots/library.png',
-    alt: 'AURA Music Library screen listing local songs with search and sort filters',
+    alt: 'VYBRIX Music Library screen listing local songs with search and sort filters',
   },
   {
     id: 'playlists',
     title: 'Playlists',
     description: 'Smart playlists (Favorites, Most Played, Recently Played) alongside custom user playlists.',
     src: '/screenshots/playlists.png',
-    alt: 'AURA Playlists screen with Smart Playlists and Custom Playlists',
+    alt: 'VYBRIX Playlists screen with Smart Playlists and Custom Playlists',
   },
   {
     id: 'settings',
     title: 'Settings & Privacy',
     description: '100% offline privacy controls, library rescan, Audio Studio shortcut, and OLED theme info.',
     src: '/screenshots/settings.png',
-    alt: 'AURA Settings screen showing Audio Studio Controls, Theme, Library Management, and Privacy',
+    alt: 'VYBRIX Settings screen showing Audio Studio Controls, Theme, Library Management, and Privacy',
   },
 ];

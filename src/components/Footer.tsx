@@ -7,7 +7,7 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-2">
             <span className="h-2.5 w-2.5 rounded-full bg-crimson" />
-            <span className="text-sm font-bold tracking-[0.22em] text-aura-text">AURA</span>
+            <span className="text-sm font-bold tracking-[0.22em] text-aura-text">VYBRIX</span>
           </div>
           <p className="mt-2 max-w-md text-xs leading-relaxed text-aura-muted">
             Privacy-first offline Android music player. No analytics, no telemetry, no cloud
@@ -18,9 +18,9 @@ export function Footer() {
         <div className="flex flex-col gap-2 text-xs text-aura-muted md:text-right">
           <p>
             Contact:{' '}
-            <span className="font-mono text-aura-text">contact@aura-player.example (placeholder)</span>
+            <span className="font-mono text-aura-text">contact@vybrix-audio.example (placeholder)</span>
           </p>
-          <p>© {year} AURA Audio Project. All rights reserved.</p>
+          <p>© {year} VYBRIX Audio Project. All rights reserved.</p>
         </div>
       </div>
     </footer>

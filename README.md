@@ -1,6 +1,6 @@
-# AURA Official Download Website (Phase 1)
+# VYBRIX Official Download Website
 
-Separate React + Vite + TypeScript + Tailwind CSS website for **AURA**, an offline Hi-Fi Android music player.
+Separate React + Vite + TypeScript + Tailwind CSS website for **VYBRIX**, an offline Hi-Fi Android music player.
 
 ## Local Development
 
