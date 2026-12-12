@@ -1,0 +1,15 @@
+node_modules
+dist
+tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example
+.vercel
+*.log
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+*.p12
+keystore.properties
