@@ -1,23 +1,16 @@
 /**
- * Phase 2 shared JSON update manifest contract.
- * Compatible with future GitHub Releases / static JSON endpoint integration.
+ * Shared JSON update manifest consumed by both the AURA website and future Android updater.
  */
 export interface UpdateManifest {
+  packageName: string;
   versionCode: number;
   versionName: string;
+  minimumSdk: number;
   apkUrl: string;
   sha256: string;
-  changelog: string[];
-}
-
-export interface ReleaseHistoryEntry {
-  versionCode: number;
-  versionName: string;
+  fileSize: number;
   releaseDate: string;
-  isPlaceholder: boolean;
-  newFeatures: string[];
-  improvements: string[];
-  bugFixes: string[];
+  changelog: string[];
 }
 
 export interface FeatureItem {

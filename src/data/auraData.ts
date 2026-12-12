@@ -1,27 +1,4 @@
-import type {
-  FeatureItem,
-  ReleaseHistoryEntry,
-  ScreenshotItem,
-  UpdateManifest,
-} from '../types/release';
-
-/**
- * Phase 2 manifest structure placeholder.
- * apkUrl and sha256 are intentionally blank until a signed APK is published.
- */
-export const LATEST_MANIFEST: UpdateManifest = {
-  versionCode: 3,
-  versionName: '1.2',
-  apkUrl: '',
-  sha256: '',
-  changelog: [],
-};
-
-export const RELEASE_META = {
-  minAndroid: 'Android 9+ (API 28+)',
-  apkSizeLabel: 'Pending signed release',
-  manifestEndpointEnv: import.meta.env.VITE_UPDATE_MANIFEST_URL || '',
-};
+import type { FeatureItem, ScreenshotItem } from '../types/release';
 
 /**
  * Features strictly matching AURA's actual Android implementation.
@@ -127,43 +104,5 @@ export const SCREENSHOT_ITEMS: ScreenshotItem[] = [
     description: '100% offline privacy controls, library rescan, Audio Studio shortcut, and OLED theme info.',
     src: '/screenshots/settings.png',
     alt: 'AURA Settings screen showing Audio Studio Controls, Theme, Library Management, and Privacy',
-  },
-];
-
-/**
- * Placeholder release history structured for Phase 2 GitHub Releases integration.
- */
-export const VERSION_HISTORY: ReleaseHistoryEntry[] = [
-  {
-    versionCode: 3,
-    versionName: '1.2',
-    releaseDate: 'Pending release date',
-    isPlaceholder: true,
-    newFeatures: [
-      'Placeholder: Offline AURA AI assistant, similar-song ranking, and smart duration playlists',
-      'Placeholder: Redesigned drag-and-drop Playback Queue with 64dp album art and Repeat/Shuffle pills',
-      'Placeholder: Expanded Spatial Audio modes (Orbit 3D, Sweep, Figure-8, Wander) & Schroeder Room Reverb',
-    ],
-    improvements: [
-      'Placeholder: Output-device-aware Speaker-Safe protection and Intelligent Studio suggestions',
-    ],
-    bugFixes: [
-      'Placeholder: Pending final device verification notes',
-    ],
-  },
-  {
-    versionCode: 2,
-    versionName: '1.1',
-    releaseDate: 'Placeholder date',
-    isPlaceholder: true,
-    newFeatures: [
-      'Placeholder: Home, Library, Playlists, Insights, and initial AURA AI tab',
-    ],
-    improvements: [
-      'Placeholder: MediaSessionService background playback and CPU wake lock support',
-    ],
-    bugFixes: [
-      'Placeholder: Duplicate generated mix cleanup',
-    ],
   },
 ];

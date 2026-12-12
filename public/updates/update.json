@@ -1,0 +1,13 @@
+{
+  "packageName": "com.studio.player",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "minimumSdk": 28,
+  "apkUrl": "",
+  "sha256": "b09bf5fea5b1338f1ab69b1c8c34cf141ab6f69c9658b7e2e1a9f3d3bebba838",
+  "fileSize": 5940300,
+  "releaseDate": "",
+  "changelog": [
+    "Initial public release of AURA."
+  ]
+}
